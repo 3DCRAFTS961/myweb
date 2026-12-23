@@ -10,19 +10,15 @@
     .container { max-width: 680px; margin: 0 auto; text-align: center; }
     h1 { font-size: 2rem; margin-bottom: 8px; }
     p.bio { color: #555; margin-bottom: 24px; }
+    .buttons {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+    }
     .btn {
-      .btn-whatsapp {
-  display: inline-block;
-  background: #25d366;
-  color: #fff;
-  text-decoration: none;
-  padding: 12px 26px;
-  border-radius: 999px;
-  font-weight: 600;
-  margin-left: 8px;
-  margin-bottom: 36px;
-}
-
       display: inline-block;
       background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
       color: #fff;
@@ -30,8 +26,21 @@
       padding: 12px 26px;
       border-radius: 999px;
       font-weight: 600;
-      margin-bottom: 36px;
     }
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      background: #25d366;
+      color: #fff;
+      border-radius: 50%;
+      text-decoration: none;
+      transition: transform 0.15s ease;
+    }
+    .btn-whatsapp:hover { transform: scale(1.06); }
+    .btn-whatsapp svg { width: 26px; height: 26px; fill: currentColor; }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -57,13 +66,17 @@
     <h1>Your Name</h1>
     <p class="bio">Hi there we turn digital ideas into physical reality and also offer custom prints.</p>
 
-    <!-- Main button to your Instagram -->
-    <a class="btn" href="https://www.instagram.com/3d_crafts961/" rel="noopener noreferrer">
-      Follow 3d_crafts961 on Instagram <!-- WhatsApp chat button -->
-<a class="btn-whatsapp" href="https://wa.me/96103519174?text=Hi%2C%20I%20came%20from%20your%20page" rel="noopener noreferrer">
-  Chat on WhatsApp
-</a>
-    </a>
+    <!-- Main button to your Instagram + WhatsApp logo button -->
+    <div class="buttons">
+      <a class="btn" href="https://www.instagram.com/3d_crafts961/" rel="noopener noreferrer">
+        Follow 3d_crafts961 on Instagram
+      </a>
+      <a class="btn-whatsapp" href="https://wa.me/96103519174?text=Hi%2C%20I%20came%20from%20your%20page" rel="noopener noreferrer" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+          <path d="M16.002 2.667C8.638 2.667 2.667 8.638 2.667 16c0 2.352.616 4.648 1.787 6.672L2.667 29.333l6.832-1.792A13.26 13.26 0 0 0 16.002 29.333C23.362 29.333 29.333 23.362 29.333 16S23.362 2.667 16.002 2.667zm0 24.167c-2.096 0-4.15-.564-5.94-1.63l-.426-.253-4.054 1.064 1.082-3.953-.277-.44A10.78 10.78 0 0 1 5.167 16c0-5.975 4.86-10.833 10.835-10.833 5.974 0 10.831 4.858 10.831 10.833 0 5.974-4.857 10.834-10.831 10.834zm5.944-8.117c-.326-.163-1.928-.951-2.227-1.06-.299-.109-.516-.163-.734.163-.217.326-.842 1.06-1.032 1.277-.19.217-.38.245-.706.082-.326-.163-1.376-.507-2.62-1.617-.968-.864-1.622-1.932-1.812-2.258-.19-.326-.02-.502.143-.664.147-.146.326-.38.489-.57.163-.19.217-.326.326-.543.109-.217.054-.408-.027-.57-.082-.163-.734-1.768-1.005-2.42-.265-.636-.534-.55-.734-.56l-.625-.01c-.217 0-.57.082-.87.408-.298.326-1.14 1.114-1.14 2.717 0 1.603 1.168 3.152 1.331 3.37.163.217 2.299 3.51 5.569 4.922.778.336 1.386.536 1.86.686.781.248 1.492.213 2.054.129.627-.094 1.928-.788 2.2-1.55.272-.761.272-1.413.19-1.55-.081-.136-.299-.217-.625-.38z"/>
+        </svg>
+      </a>
+    </div>
 
     <!-- Curated gallery linking to your Instagram posts -->
     <div class="grid">
